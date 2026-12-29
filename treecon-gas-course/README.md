@@ -88,6 +88,10 @@ node verify-projector.mjs
 
 ## GitHub Pages
 
+目前儲存庫根目錄為上層 `2027_GAS教學`，網站位於 `treecon-gas-course/`。請在 GitHub 儲存庫 **Settings → Pages → Build and deployment → Source** 選擇 **GitHub Actions**。根目錄的 `.github/workflows/pages.yml` 會在推送 `main` 時建置、檢查並發布 `treecon-gas-course/docs`；也能從 Actions 手動執行。此結構不適用下方的分支 `/docs` 設定，因為根目錄沒有 `docs`。
+
+若日後將網站拆成獨立儲存庫，可採用以下設定：
+
 將整個 `treecon-gas-course` 作為儲存庫根目錄，建議儲存庫同名。
 
 在 GitHub 儲存庫 **Settings → Pages** 選擇 **Deploy from a branch → main → /docs**（若主分支名稱不同，選實際分支）。此設定不會代為執行 Node 建置，須先在本機執行建置再提交 `docs`。
